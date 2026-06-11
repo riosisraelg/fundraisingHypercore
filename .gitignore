@@ -1,84 +1,88 @@
-# === macOS ===
-.DS_Store
-.AppleDouble
-.LSOverride
-._*
+# Dependencies
+node_modules/
+.node/
+jspm_packages/
+web_modules/
 
-# === VS Code / Kiro ===
-.vscode/
-*.code-workspace
-
-# === LaTeX ===
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex(busy)
-*.bbl
-*.blg
-*.nav
-*.snm
-*.vrb
-*.bcf
-*.run.xml
-
-# === Python ===
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
+# Virtual Environments
 venv/
 .venv/
-*.egg-info/
-*.egg
+env/
+ENV/
+backend/venv/
+backend/.venv/
+jmj-fundraising/.node/
+jmj-fundraising/node_modules/
+jmj-fundraising/backend/venv/
+jmj-fundraising/backend/.venv/
+
+# Build and distribution
 dist/
+dist-ssr/
 build/
-.eggs/
-pip-log.txt
-pip-delete-this-directory.txt
-.mypy_cache/
-.pytest_cache/
-.coverage
-htmlcov/
-*.cover
+out/
+.next/
+.nuxt/
+jmj-fundraising/dist/
+jmj-fundraising/dist-ssr/
 
-# === Django ===
-*.sqlite3
-db.sqlite3
-media/
-staticfiles/
-backend/.env
-
-# === Node / React ===
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnp
-.pnp.js
+# Environment files and credentials
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+.env.*.local
+backend/.env
+backend/.env.local
+jmj-fundraising/.env
+jmj-fundraising/.env.local
+jmj-fundraising/.env.*.local
+jmj-fundraising/backend/.env
+jmj-fundraising/backend/.env.local
+*.pem
+*.key
 
-# === AWS Amplify Gen 2 ===
-.amplify
-amplify_outputs*
-amplifyconfiguration*
+# Editor and Tooling configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.eslintcache
+.parcel-cache
+.cache/
+.replit
+.replit.backup
 
-# === Vite / Build ===
-dist
-dist-ssr
-*.local
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
 
-# Duplicate files with spaces (macOS copies)
-* 2.*
-* 3.*
+# Testing
+coverage/
+.nyc_output/
+.pytest_cache/
+.hypothesis/
+jmj-fundraising/.hypothesis/
+
+# Backend (Python / Django)
+__pycache__/
+**/__pycache__/
+db.sqlite3
+*.sqlite3
+staticfiles/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+backend/db.sqlite3
+backend/*.sqlite3
+backend/staticfiles/
+jmj-fundraising/backend/db.sqlite3
+jmj-fundraising/backend/*.sqlite3
+jmj-fundraising/backend/staticfiles/
